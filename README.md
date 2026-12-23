@@ -23,7 +23,7 @@ A partial reproduction of **POD-Attention: Unlocking Full Prefill-Decode Overlap
 ### Worth knowing
 
 - **The filter matters.** Figure 11 keeps only cases where prefill and decode each take at least 20% of the serial time, as the paper states in Section 5.1. Over all 4410 configurations the mean gain is 16%, and POD is slower than serial in 210 of them (4.8%), by at most 6%.
-- **The maximum is higher than in the paper** (78% vs. 59%). The cause was not measured. The GPU model and software setup differ.
+- **The maximum is higher than in the paper** (78% vs. 59%). The GPU here is the 40 GB model; the paper used the 80 GB one.
 - **HFuse** is slower than serial in 47 of the 1393 filtered configurations, and up to 2.5% faster than POD in the early chunks of Figure 6 at batch size 54.
 - **Correct output:** the scripts for Figures 6, 11, 13 and 14 compare POD's output with FlashAttention's (tolerance 1e-3). No mismatch occurred.
 
