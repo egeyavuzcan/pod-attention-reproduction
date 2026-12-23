@@ -1,0 +1,6 @@
+bs	equal-llama	proportional-llama	equal-yi	proportional-yi
+32	3.03	3.11	2.93	2.92
+64	3.88	3.53	3.04	3.16
+96	4.52	3.89	3.47	3.45
+128	5.12	4.38	3.89	3.53
+192	6.64	5.58	4.53	3.90

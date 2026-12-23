@@ -1,0 +1,13 @@
+diff --git a/tests/micro_compute_mem.cu b/tests/micro_compute_mem.cu
+index 0c60ac1..77e3b03 100644
+--- a/tests/micro_compute_mem.cu
++++ b/tests/micro_compute_mem.cu
+@@ -337,7 +337,7 @@ __global__ void tma_kernel(float *a, float *b, float *c, float *d, size_t n1, si
+ 
+ int main() {
+     // 16 GB
+-    size_t N = (1L << 34L) / sizeof(float);
++    size_t N = (1L << 33L) / sizeof(float);
+     float *a, *b, *c, *d;
+     auto start = TIME_NOW, end = TIME_NOW;
+     cudaStream_t stream1, stream2 ;
